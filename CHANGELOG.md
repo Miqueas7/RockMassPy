@@ -4,6 +4,23 @@ All released versions of RockMassPy. The format follows [Keep a Changelog](https
 the project uses [semantic versioning](https://semver.org/). Before 1.0 the API may still change between minor
 versions.
 
+## [0.5.1] - 2026-12-15
+
+Wheels for Python 3.15 and one fix; the calculations are the same as in 0.5.0.
+
+### Added
+
+- Wheels for CPython 3.15 on Linux, Windows and macOS.
+
+### Changed
+
+- Wheels are built with cibuildwheel 4, which repairs the Windows wheels with delvewheel.
+
+### Fixed
+
+- `jcond89_continuous` and `jcond14_continuous` given several missing values now always name the first one
+  (`persistence_m`, `continuity_m`); the order depended on the compiler. Valid inputs give the same result.
+
 ## [0.5.0] - 2026-11-15
 
 Phase 8C: 2D boundary elements (stresses around excavations). Phase 8D: surrogate model.
@@ -221,6 +238,7 @@ decides. Full documentation: <https://miqueas.dev/rockmasspy>.
   optional extras `io`, `viz`, `report` and `ml`; type stubs (`py.typed`).
 - Thirteen worked examples in `examples/` with synthetic data only.
 
+[0.5.1]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.5.1
 [0.5.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.5.0
 [0.4.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.4.0
 [0.3.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.3.0
