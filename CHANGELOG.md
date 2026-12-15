@@ -4,6 +4,20 @@ All released versions of RockMassPy. The format follows [Keep a Changelog](https
 the project uses [semantic versioning](https://semver.org/). Before 1.0 the API may still change between minor
 versions.
 
+## [0.6.0] - 2026-12-15
+
+Connector with apsg, the Python stereonet library.
+
+### Added
+
+- `rockmasspy.apsg`: `to_apsg` turns `PlaneOrientation`s into an `apsg.folset`, `LineOrientation`s into an
+  `apsg.linset` and `JointRecord`s into one `folset` per `familia` (rows without one under `UNGROUPED`);
+  `from_apsg` brings `fol`, `lin`, `folset` and `linset` back. Same conventions (dip direction / dip, lower
+  hemisphere); poles, intersections and α95 match `pole_of`, `plane_intersection` and `fisher_stats`. Optional extra
+  `apsg` (Python 3.12+), imported only when called.
+- Example 19, `examples/19-estereograma-apsg/`: apsg stereonet of invented joint sets, then Markland kinematics and
+  the wedge factor of safety in RockMassPy.
+
 ## [0.5.1] - 2026-12-15
 
 Wheels for Python 3.15 and one fix; the calculations are the same as in 0.5.0.
@@ -238,6 +252,7 @@ decides. Full documentation: <https://miqueas.dev/rockmasspy>.
   optional extras `io`, `viz`, `report` and `ml`; type stubs (`py.typed`).
 - Thirteen worked examples in `examples/` with synthetic data only.
 
+[0.6.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.6.0
 [0.5.1]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.5.1
 [0.5.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.5.0
 [0.4.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.4.0

@@ -9,7 +9,7 @@ normativos por país, análisis de taludes en roca (cinemática, estereografía,
 **Documentación: <https://miqueas.dev/rockmasspy>** (guía, métodos, casos resueltos y referencia de la API, en
 español e inglés). Los cambios de cada versión están en [CHANGELOG.md](https://github.com/Miqueas7/RockMassPy/blob/main/CHANGELOG.md) (en inglés).
 
-**Estado:** versión 0.5.1 (fases 1 a 5: núcleo y tablas por labor, sostenimiento y perfil de Perú, tajo abierto, módulo predictivo, mina sintética y banco de pruebas; fase 7: incertidumbre en las clasificaciones; 0.3.0: todas las curvas continuas del RMR89 y del RMR14 de Kundu et al. (2020), comprobadas contra la Tabla 3 del artículo; fase 8: túneles analíticos (convergencia-confinamiento) y resultados externos de Slide2, RS2 y FLAC3D, elementos de contorno 2D y modelo sustituto; fase 8 completa).
+**Estado:** versión 0.6.0 (fases 1 a 5: núcleo y tablas por labor, sostenimiento y perfil de Perú, tajo abierto, módulo predictivo, mina sintética y banco de pruebas; fase 7: incertidumbre en las clasificaciones; 0.3.0: todas las curvas continuas del RMR89 y del RMR14 de Kundu et al. (2020), comprobadas contra la Tabla 3 del artículo; fase 8: túneles analíticos (convergencia-confinamiento) y resultados externos de Slide2, RS2 y FLAC3D, elementos de contorno 2D y modelo sustituto; fase 8 completa).
 La librería recomienda, el ingeniero decide.
 
 ## Instalación
@@ -29,6 +29,7 @@ Los extras opcionales agregan lo que no es cálculo puro:
 | `viz` | `matplotlib` | Carta Q, gráficos de estabilidad, estereogramas, cartillas, perfiles y mapas |
 | `report` | `python-docx` | Informe Word (el informe HTML no necesita nada extra) |
 | `ml` | `numpy`, `scipy` | Módulo predictivo |
+| `apsg` | `apsg` (Python 3.12+) | Pasar planos, líneas y familias a los estereogramas de apsg y de vuelta |
 
 ```bash
 pip install "rockmasspy[io,viz,report,ml]"
@@ -346,6 +347,13 @@ rockmass slope --faces Taludes.csv --families Familias.csv --report taludes.html
 ```
 
 Ve `examples/08-taludes-cinematica-smr-qslope/`.
+
+Para dibujar con [apsg](https://github.com/ondrolexa/apsg), `rockmasspy.apsg.to_apsg` convierte `PlaneOrientation` en
+un `apsg.folset`, `LineOrientation` en un `apsg.linset` y `JointRecord` en un `folset` por `familia`; `from_apsg`
+trae de vuelta `fol`, `lin`, `folset` y `linset`, para que los datos que ya están en apsg pasen por `check_plane`,
+`check_intersection`, cuñas y equilibrio límite. Las convenciones son las mismas (dirección de buzamiento /
+buzamiento, hemisferio inferior). El `kappa` de `fisher_stats` es (N - 1)/(N - R); apsg puede dar además
+N/(N - R). Necesita `pip install "rockmasspy[apsg]"` (Python 3.12+). Ve `examples/19-estereograma-apsg/`.
 
 ## Bloques en roca, probabilidad de falla y diseño banco–berma
 
@@ -935,7 +943,7 @@ Si RockMassPy te sirve en tu trabajo, cítalo. GitHub muestra el botón «Cite t
 [CITATION.cff](https://github.com/Miqueas7/RockMassPy/blob/main/CITATION.cff):
 
 > Quintanilla Ventura, M. (2026). *RockMassPy: rock mass classifications, Hoek-Brown strength and mining
-> geomechanics* (versión 0.5.1) [Software]. https://doi.org/10.5281/zenodo.25163539
+> geomechanics* (versión 0.6.0) [Software]. https://doi.org/10.5281/zenodo.25163539
 
 Cada resultado registra además el método y la edición que sigue (`result.info`); cita también esa fuente original.
 

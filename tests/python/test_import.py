@@ -4,7 +4,7 @@ import rockmasspy as rm
 
 
 def test_version():
-    assert rm.__version__ == "0.5.1"
+    assert rm.__version__ == "0.6.0"
     assert version("rockmasspy") == rm.__version__  # pyproject.toml y __init__.py no se desfasan
 
 

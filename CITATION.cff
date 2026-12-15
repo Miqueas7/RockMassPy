@@ -13,7 +13,7 @@ authors:
     given-names: "Miqueas"
     email: "miqueasq@gmail.com"
     orcid: "https://orcid.org/0009-0001-8503-3498"
-version: "0.5.1"
+version: "0.6.0"
 date-released: "2026-12-15"
 license: MIT
 repository-code: "https://github.com/Miqueas7/RockMassPy"

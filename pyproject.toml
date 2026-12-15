@@ -5,7 +5,7 @@ build-backend = "scikit_build_core.build"
 [project]
 name = "rockmasspy"
 dynamic = ["readme"]
-version = "0.5.1"
+version = "0.6.0"
 description = "Rock mass classifications, Hoek-Brown strength, support design and rock slope analysis (kinematics, stereonets, block and limit equilibrium) for mining. C++ core, Python API"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -44,6 +44,7 @@ io = ["pyyaml>=6.0", "openpyxl>=3.1"]
 viz = ["matplotlib>=3.8"]
 report = ["python-docx>=1.1"]
 ml = ["numpy>=1.24", "scipy>=1.10"]
+apsg = ["apsg>=2.0; python_version >= '3.12'"]  # conector de estereogramas; apsg pide Python 3.12+
 
 [project.scripts]
 rockmass = "rockmasspy.cli:main"

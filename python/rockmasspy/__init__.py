@@ -2,7 +2,7 @@
 
 from ._rockmasspy_core import *  # noqa: F401,F403
 
-__version__ = "0.5.1"
+__version__ = "0.6.0"
 
 
 def _install_reprs():
