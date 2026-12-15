@@ -150,6 +150,8 @@ def test_jcond_sums_and_feed_the_ratings():
         rm.jcond89_continuous(rm.JointCondition89Continuous())
     j14 = rm.JointCondition14Continuous(continuity_m=2, jrc=10, infilling_mm=1, i5_pct=20, soft_infilling=True)
     assert rm.jcond14_continuous(j14) == pytest.approx(13.2746, abs=1e-4)
+    with pytest.raises(ValueError, match="continuity_m"):
+        rm.jcond14_continuous(rm.JointCondition14Continuous())
 
     i = _input(rm.RmrFunctions.Continuous)
     i.joint_condition_rating, i.water, i.water_rating = rm.jcond89_continuous(j), None, rm.rating_inflow89_continuous(25)

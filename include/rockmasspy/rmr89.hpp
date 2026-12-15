@@ -157,9 +157,12 @@ struct JointCondition89Continuous {
 
 /// Suma de las cinco curvas (0-30): se pasa a Rmr89Input.joint_condition_rating.
 inline double jcond89_continuous(const JointCondition89Continuous& j) {
-    return rating_persistence89_continuous(j.persistence_m) + rating_aperture89_continuous(j.aperture_mm) +
-           rating_roughness89_continuous(j.jrc) + rating_infilling89_continuous(j.infilling_mm, j.soft_infilling) +
-           rating_weathering89_continuous(j.i5_pct);
+    // Una sentencia por término: el orden de los operandos de + no está definido y el error debe nombrar el primero.
+    double r = rating_persistence89_continuous(j.persistence_m);
+    r += rating_aperture89_continuous(j.aperture_mm);
+    r += rating_roughness89_continuous(j.jrc);
+    r += rating_infilling89_continuous(j.infilling_mm, j.soft_infilling);
+    return r + rating_weathering89_continuous(j.i5_pct);
 }
 
 /// Suma de persistencia, apertura, rugosidad, relleno e intemperismo (0-30).

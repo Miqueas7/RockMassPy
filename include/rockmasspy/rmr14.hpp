@@ -79,8 +79,11 @@ struct JointCondition14Continuous {
 
 /// Suma de continuidad, rugosidad, relleno y alteración (0-20): se pasa a Rmr14Input.joint_condition_rating.
 inline double jcond14_continuous(const JointCondition14Continuous& j) {
-    return rmr14_continuity_rating(j.continuity_m) + rmr14_roughness_rating(j.jrc) +
-           rmr14_infilling_rating(j.infilling_mm, j.soft_infilling) + rmr14_weathering_rating(j.i5_pct);
+    // Una sentencia por término, como en jcond89_continuous.
+    double r = rmr14_continuity_rating(j.continuity_m);
+    r += rmr14_roughness_rating(j.jrc);
+    r += rmr14_infilling_rating(j.infilling_mm, j.soft_infilling);
+    return r + rmr14_weathering_rating(j.i5_pct);
 }
 
 inline int rating_continuity14(double m) {
