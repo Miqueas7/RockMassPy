@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use RockMassPy in your work, please cite it as below."
 type: software
 title: "RockMassPy: rock mass classifications, Hoek-Brown strength and mining geomechanics"
+doi: 10.5281/zenodo.25163539
 abstract: >-
   Open-source rock mass engineering library for mining: rock mass classifications (RQD, RMR, Q, GSI, MRMR, Q-slope,
   SMR), Hoek-Brown strength, site-customizable classification tables, charts, ground support recommendation,
@@ -11,6 +12,7 @@ authors:
   - family-names: "Quintanilla Ventura"
     given-names: "Miqueas"
     email: "miqueasq@gmail.com"
+    orcid: "https://orcid.org/0009-0001-8503-3498"
 version: "0.5.0"
 date-released: "2026-11-15"
 license: MIT

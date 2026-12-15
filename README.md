@@ -1,5 +1,7 @@
 # RockMassPy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163539.svg)](https://doi.org/10.5281/zenodo.25163539)
+
 Open-source rock mass engineering library for mining: rock mass classifications (RQD, RMR, Q, GSI, MRMR, Q-slope, SMR),
 Hoek-Brown strength, site-customizable classification tables, charts, ground support recommendation, per-country
 regulatory profiles, rock slope analysis (kinematics, stereonets, block and limit equilibrium), uncertainty in classifications and data-driven support prediction. C++20 core with a Python API.
@@ -907,7 +909,7 @@ If RockMassPy helps your work, please cite it. GitHub shows a "Cite this reposit
 [CITATION.cff](https://github.com/Miqueas7/RockMassPy/blob/main/CITATION.cff):
 
 > Quintanilla Ventura, M. (2026). *RockMassPy: rock mass classifications, Hoek-Brown strength and mining
-> geomechanics* (version 0.5.0) [Computer software]. https://github.com/Miqueas7/RockMassPy
+> geomechanics* (version 0.5.0) [Computer software]. https://doi.org/10.5281/zenodo.25163539
 
 Each result also records the method and edition it follows (`result.info`); cite that original source as well.
 
