@@ -4,12 +4,25 @@
 
 Librería open source de ingeniería de macizo rocoso para minería: clasificaciones (RQD, RMR, Q, GSI, MRMR, Q-slope, SMR),
 resistencia de Hoek-Brown, tablas personalizables por labor, gráficos, recomendación de sostenimiento, perfiles
-normativos por país, análisis de taludes en roca (cinemática, estereografía, bloques y equilibrio límite), incertidumbre en las clasificaciones y predicción de sostenimiento con datos históricos. Núcleo en C++20 con API en Python.
+normativos por país, análisis de taludes en roca (cinemática, estereografía, bloques y equilibrio límite), excavaciones
+subterráneas (convergencia-confinamiento, capacidad del revestimiento, elementos de contorno 2D), revisión de
+resultados de Slide2, RS2 y FLAC3D, incertidumbre en las clasificaciones, modelos sustitutos y predicción de
+sostenimiento con datos históricos. Núcleo en C++20 con API en Python y conector con apsg.
 
 **Documentación: <https://miqueas.dev/rockmasspy>** (guía, métodos, casos resueltos y referencia de la API, en
 español e inglés). Los cambios de cada versión están en [CHANGELOG.md](https://github.com/Miqueas7/RockMassPy/blob/main/CHANGELOG.md) (en inglés).
 
-**Estado:** versión 0.6.0 (fases 1 a 5: núcleo y tablas por labor, sostenimiento y perfil de Perú, tajo abierto, módulo predictivo, mina sintética y banco de pruebas; fase 7: incertidumbre en las clasificaciones; 0.3.0: todas las curvas continuas del RMR89 y del RMR14 de Kundu et al. (2020), comprobadas contra la Tabla 3 del artículo; fase 8: túneles analíticos (convergencia-confinamiento) y resultados externos de Slide2, RS2 y FLAC3D, elementos de contorno 2D y modelo sustituto; fase 8 completa).
+**Estado:** versión 0.6.0. Qué cubre:
+
+- **Clasificaciones:** RQD, RMR (1976, 1989, 2014 y las curvas continuas de Kundu et al. 2020), Q, GSI, MRMR, tablas
+  por labor, gráficos, proceso por lotes, informe Word/HTML y la CLI `rockmass`, con incertidumbre por Monte Carlo.
+- **Sostenimiento y normativa:** carta Q, Mathews y MRMR para tajeos, el perfil de Perú (DS 024-2016-EM).
+- **Tajo abierto:** estereografía, cinemática de Markland, SMR, Q-slope, bloques planares, en cuña y de volteo,
+  equilibrio límite 2D, Sarma, Newmark y criterios de aceptación.
+- **Subterráneo:** convergencia-confinamiento, capacidad del revestimiento, elementos de contorno 2D, resultados de
+  Slide2, RS2 y FLAC3D, y modelos sustitutos.
+- **Módulo predictivo:** predicción del sostenimiento con el histórico de la mina, probado en una mina sintética.
+
 La librería recomienda, el ingeniero decide.
 
 ## Instalación

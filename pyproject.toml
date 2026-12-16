@@ -6,7 +6,7 @@ build-backend = "scikit_build_core.build"
 name = "rockmasspy"
 dynamic = ["readme"]
 version = "0.6.0"
-description = "Rock mass classifications, Hoek-Brown strength, support design and rock slope analysis (kinematics, stereonets, block and limit equilibrium) for mining. C++ core, Python API"
+description = "Rock mass classifications, Hoek-Brown strength, support design, rock slope analysis and underground excavations (convergence-confinement, boundary elements) for mining. C++ core, Python API"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
@@ -15,7 +15,8 @@ authors = [
 ]
 keywords = ["mining", "geomechanics", "rock-mass", "RMR", "Q-system", "GSI",
             "hoek-brown", "engineering", "rock-slope", "slope-stability", "kinematic-analysis",
-            "stereonet", "markland", "smr", "monte-carlo", "limit-equilibrium"]
+            "stereonet", "markland", "smr", "monte-carlo", "limit-equilibrium", "tunnels",
+            "convergence-confinement", "boundary-element-method"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
@@ -36,6 +37,8 @@ Homepage = "https://github.com/Miqueas7/RockMassPy"
 Documentation = "https://miqueas.dev/rockmasspy"
 Repository = "https://github.com/Miqueas7/RockMassPy"
 Issues = "https://github.com/Miqueas7/RockMassPy/issues"
+Changelog = "https://github.com/Miqueas7/RockMassPy/blob/main/CHANGELOG.md"
+DOI = "https://doi.org/10.5281/zenodo.25163539"
 
 [project.optional-dependencies]
 # scikit-learn y statsmodels: solo oráculos de las pruebas (pytest.importorskip), nunca en tiempo de ejecución

@@ -4,9 +4,10 @@ All released versions of RockMassPy. The format follows [Keep a Changelog](https
 the project uses [semantic versioning](https://semver.org/). Before 1.0 the API may still change between minor
 versions.
 
-## [0.6.0] - 2026-12-15
+## [0.6.0] - 2026-12-16
 
-Connector with apsg, the Python stereonet library.
+Connector with apsg, the Python stereonet library; wheels for Python 3.15 and one fix. The calculations are the same
+as in 0.5.0.
 
 ### Added
 
@@ -17,13 +18,6 @@ Connector with apsg, the Python stereonet library.
   `apsg` (Python 3.12+), imported only when called.
 - Example 19, `examples/19-estereograma-apsg/`: apsg stereonet of invented joint sets, then Markland kinematics and
   the wedge factor of safety in RockMassPy.
-
-## [0.5.1] - 2026-12-15
-
-Wheels for Python 3.15 and one fix; the calculations are the same as in 0.5.0.
-
-### Added
-
 - Wheels for CPython 3.15 on Linux, Windows and macOS.
 
 ### Changed
@@ -69,7 +63,9 @@ Phase 8C: 2D boundary elements (stresses around excavations). Phase 8D: surrogat
 - In RS2 mode, tension is checked with the minimum of the three principal stresses (including sigma_z), which is
   conservative; RS2's text says "Sigma 3".
 
-## [0.4.0] - 2026-11-14
+## 0.4.0 - 2026-11-14
+
+Not published on PyPI: these changes first shipped in 0.5.0.
 
 Phase 8B: analytical tunnel excavations (convergence-confinement). Phase 8A: results from external programs
 (Slide2, RS2, FLAC3D) read, checked and compared.
@@ -253,9 +249,7 @@ decides. Full documentation: <https://miqueas.dev/rockmasspy>.
 - Thirteen worked examples in `examples/` with synthetic data only.
 
 [0.6.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.6.0
-[0.5.1]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.5.1
 [0.5.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.5.0
-[0.4.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.4.0
 [0.3.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.3.0
 [0.2.0]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.2.0
 [0.1.1]: https://github.com/Miqueas7/RockMassPy/releases/tag/v0.1.1

@@ -11,7 +11,8 @@ concurrency:
 
 jobs:
   # Suite C++ en las tres plataformas, en Debug y Release por separado: la optimización puede mover la coma
-  # flotante y varias pruebas miran fronteras exactas de las tablas.
+  # flotante y varias pruebas miran fronteras exactas de las tablas. En macOS solo Release (lo que se publica):
+  # GitHub tiene pocas máquinas macOS y cancela trabajos; Debug ya se prueba en Linux y Windows.
   cpp:
     name: C++ ${{ matrix.os }} / ${{ matrix.build_type }}
     runs-on: ${{ matrix.os }}
@@ -20,6 +21,9 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
         build_type: [Debug, Release]
+        exclude:
+          - os: macos-latest
+            build_type: Debug
     steps:
       - uses: actions/checkout@v7
       - name: Configurar

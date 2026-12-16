@@ -4,12 +4,27 @@
 
 Open-source rock mass engineering library for mining: rock mass classifications (RQD, RMR, Q, GSI, MRMR, Q-slope, SMR),
 Hoek-Brown strength, site-customizable classification tables, charts, ground support recommendation, per-country
-regulatory profiles, rock slope analysis (kinematics, stereonets, block and limit equilibrium), uncertainty in classifications and data-driven support prediction. C++20 core with a Python API.
+regulatory profiles, rock slope analysis (kinematics, stereonets, block and limit equilibrium), underground
+excavations (convergence-confinement, lining capacity, 2D boundary elements), checks of Slide2, RS2 and FLAC3D
+results, uncertainty in classifications, surrogate models and data-driven support prediction. C++20 core with a
+Python API and a connector to apsg.
 
 **Documentation: <https://miqueas.dev/rockmasspy>** (guide, methods, worked examples and API reference, in English
 and Spanish). Changes per version are in [CHANGELOG.md](https://github.com/Miqueas7/RockMassPy/blob/main/CHANGELOG.md).
 
-**Status:** version 0.6.0 (phases 1 to 5: calculation core and per-labor tables, support and the Peru profile, open pit, predictive module, synthetic mine and test bench; phase 7: uncertainty in classifications; 0.3.0: every continuous RMR89 and RMR14 curve of Kundu et al. (2020), checked against Table 3 of the paper; phase 8: analytical tunnels (convergence-confinement) and external results from Slide2, RS2 and FLAC3D, 2D boundary elements and a surrogate model; phase 8 complete). The library recommends, the engineer decides.
+**Status:** version 0.6.0. What it covers:
+
+- **Classifications:** RQD, RMR (1976, 1989, 2014, and the continuous curves of Kundu et al. 2020), Q, GSI, MRMR,
+  per-labor tables, charts, batch processing, Word/HTML report and the `rockmass` CLI, with uncertainty by Monte
+  Carlo.
+- **Support and regulations:** Q chart, Mathews and MRMR for stopes, the Peru profile (DS 024-2016-EM).
+- **Open pit:** stereonets, Markland kinematics, SMR, Q-slope, planar, wedge and toppling blocks, 2D limit equilibrium,
+  Sarma, Newmark and acceptance criteria.
+- **Underground:** convergence-confinement, lining capacity, 2D boundary elements, results from Slide2, RS2 and
+  FLAC3D, and surrogate models.
+- **Predictive module:** support prediction from the mine's history, tested on a synthetic mine.
+
+The library recommends, the engineer decides.
 
 ## Installation
 

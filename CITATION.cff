@@ -5,16 +5,19 @@ title: "RockMassPy: rock mass classifications, Hoek-Brown strength and mining ge
 doi: 10.5281/zenodo.25163539
 abstract: >-
   Open-source rock mass engineering library for mining: rock mass classifications (RQD, RMR, Q, GSI, MRMR, Q-slope,
-  SMR), Hoek-Brown strength, site-customizable classification tables, charts, ground support recommendation,
-  per-country regulatory profiles, open-pit slope analysis and data-driven support prediction. C++20 core with a
-  Python API. Every result records the method edition it follows.
+  SMR) and their uncertainty, Hoek-Brown strength, site-customizable classification tables, charts, ground support
+  recommendation, per-country regulatory profiles, rock slope analysis (kinematics, stereonets, block and limit
+  equilibrium), underground excavations (convergence-confinement, lining capacity, 2D boundary elements), checks of
+  Slide2, RS2 and FLAC3D results, surrogate models and data-driven support prediction. C++20 core with a Python API
+  and a connector to apsg. Every result records the method edition it follows.
 authors:
   - family-names: "Quintanilla Ventura"
     given-names: "Miqueas"
     email: "miqueasq@gmail.com"
     orcid: "https://orcid.org/0009-0001-8503-3498"
+    affiliation: "Shift Gamma"
 version: "0.6.0"
-date-released: "2026-12-15"
+date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/Miqueas7/RockMassPy"
 url: "https://miqueas.dev/rockmasspy"
@@ -27,3 +30,11 @@ keywords:
   - GSI
   - Hoek-Brown
   - slope stability
+  - rock slope
+  - limit equilibrium
+  - tunnels
+  - convergence-confinement
+  - boundary element method
+  - stereonet
+  - uncertainty
+  - Python
