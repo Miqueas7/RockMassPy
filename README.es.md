@@ -1,6 +1,6 @@
 # RockMassPy
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163539.svg)](https://doi.org/10.5281/zenodo.25163539)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163539.svg)](https://doi.org/10.5281/zenodo.25163539) [![Mentioned in Awesome Mining](https://awesome.re/mentioned-badge.svg)](https://github.com/XploraHub/awesome-mining)
 
 Librería open source de ingeniería de macizo rocoso para minería: clasificaciones (RQD, RMR, Q, GSI, MRMR, Q-slope, SMR),
 resistencia de Hoek-Brown, tablas personalizables por labor, gráficos, recomendación de sostenimiento, perfiles

@@ -1,6 +1,6 @@
 # RockMassPy
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163539.svg)](https://doi.org/10.5281/zenodo.25163539)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163539.svg)](https://doi.org/10.5281/zenodo.25163539) [![Mentioned in Awesome Mining](https://awesome.re/mentioned-badge.svg)](https://github.com/XploraHub/awesome-mining)
 
 Open-source rock mass engineering library for mining: rock mass classifications (RQD, RMR, Q, GSI, MRMR, Q-slope, SMR),
 Hoek-Brown strength, site-customizable classification tables, charts, ground support recommendation, per-country
